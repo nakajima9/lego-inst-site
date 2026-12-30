@@ -1,0 +1,13 @@
+[
+  {
+    "id": "demo-1", "stepId": "デモ.ldr#0", "start": [0, -70, 0], "end": [0, 80, 0], "partIds": ["0"],
+    "hidden": "hide", "heads": "end", "headOnTop": false,
+    "style": { "color": "#c02424", "widthMm": 1, "headMm": 4, "outline": true }
+  },
+  {
+    "id": "demo-2", "stepId": "デモ.ldr#3", "start": [0, -14, -130], "end": [0, -14, 110], "partIds": ["4"],
+    "from": { "partId": "4", "kind": "pin", "position": [0, -14, -40], "axis": [0, 0, 1] }, "to": { "partId": "3", "kind": "pinHole", "position": [0, -14, -40], "axis": [0, 0, -1] },
+    "hidden": "dashed", "heads": "end", "headOnTop": false,
+    "style": { "color": "#c02424", "widthMm": 1, "headMm": 4, "outline": true }
+  }
+]
